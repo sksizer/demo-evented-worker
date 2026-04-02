@@ -51,7 +51,7 @@
     "@storybook/vue3-vite": "^10.2.13",
     "@tailwindcss/vite": "^4.2.1",
     "@types/node": "^25.5.0",
-    "@vitejs/plugin-vue": "^6.0.4",
+    "@vitejs/plugin-vue": "^6.0.5",
     "eslint-config-prettier": "^10.1.8",
     "oxlint": "^1.50.0",
     "prettier": "^3.8.1",
